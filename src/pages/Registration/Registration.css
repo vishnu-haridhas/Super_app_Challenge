@@ -1,0 +1,153 @@
+.registration-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+.registration-left {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.left-content {
+  position: absolute;
+  bottom: 10%;
+  left: 5%;
+  width: 80%;
+}
+
+.left-content h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: white;
+  line-height: 1.1;
+}
+
+.registration-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg-color);
+}
+
+.form-container {
+  width: 70%;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-title {
+  font-family: var(--font-accent);
+  color: var(--accent-color);
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--text-primary);
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+  background: #292929;
+  border: none;
+  padding: 0.8rem 1rem;
+  border-radius: 4px;
+  color: white;
+  font-size: 1rem;
+}
+
+.error-input {
+  border: 1px solid var(--error-color) !important;
+}
+
+.error-text {
+  color: var(--error-color);
+  font-size: 0.8rem;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.signup-btn {
+  background-color: var(--accent-color);
+  color: white;
+  padding: 0.8rem;
+  border-radius: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-top: 1rem;
+}
+
+.signup-btn:hover {
+  background-color: #5ec75f;
+  transform: scale(1.02);
+}
+
+.footer-text {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  margin-top: 1.5rem;
+  line-height: 1.4;
+}
+
+.footer-text span {
+  color: var(--accent-color);
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .registration-container {
+    flex-direction: column;
+  }
+  .registration-left {
+    height: 30vh;
+  }
+  .left-content h1 {
+    font-size: 2rem;
+  }
+  .registration-right {
+    flex: 2;
+  }
+  .form-container {
+    width: 90%;
+    padding: 2rem 0;
+  }
+}

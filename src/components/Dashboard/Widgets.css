@@ -1,0 +1,297 @@
+.widget-card {
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  color: white;
+}
+
+
+.profile-widget {
+  flex: 1;
+  display: flex;
+  padding: 1.5rem;
+  gap: 1.5rem;
+  background: #5746FF;
+}
+
+.profile-img {
+  width: 100px;
+  height: 100%;
+}
+
+.profile-img img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.profile-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.user-name {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.user-email {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.user-username {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.category-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+}
+
+.weather-widget {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.weather-header {
+  background: #FF8585;
+  padding: 0.5rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.weather-main {
+  background: #101744;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 1rem;
+}
+
+.vertical-line {
+  width: 1px;
+  height: 60%;
+  background: white;
+}
+
+.weather-icon-temp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.weather-temp-pressure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.temp {
+  font-size: 2.5rem;
+  font-weight: 900;
+}
+
+.weather-stat {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+}
+
+.stat-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.notes-widget {
+  height: 100%;
+  background: #F1C75B;
+  color: black;
+  display: flex;
+  flex-direction: column;
+}
+
+.notes-header {
+  padding: 1.5rem 1.5rem 0.5rem;
+}
+
+.notes-header h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.notes-widget textarea {
+  flex: 1;
+  background: transparent;
+  border: none;
+  resize: none;
+  font-size: 1.2rem;
+  padding: 1rem 1.5rem;
+  outline: none;
+  font-family: inherit;
+  line-height: 1.4;
+}
+
+
+.news-widget {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.news-image-container {
+  height: 60%;
+  position: relative;
+}
+
+.news-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.news-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 1rem;
+}
+
+.news-content {
+  flex: 1;
+  padding: 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  background: white;
+  color: black;
+}
+
+
+.timer-widget {
+  height: 100%;
+  background: #1E2343;
+  padding: 1rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5rem;
+  border-radius: 20px;
+}
+
+.timer-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.timer-circle {
+  position: relative;
+  width: 130px;
+  height: 130px;
+}
+
+.circle-bg {
+  fill: none;
+  stroke: #191E39;
+  stroke-width: 6;
+}
+
+.circle-progress {
+  fill: none;
+  stroke: #FF6A6A;
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-dasharray: 283;
+  transition: stroke-dashoffset 0.5s linear;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}
+
+.time-display {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.timer-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.time-controls {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+}
+
+.control-group p {
+  font-size: 0.7rem;
+  color: #949494;
+  margin-bottom: 2px;
+}
+
+.control-group span {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.control-group svg {
+  cursor: pointer;
+  color: #949494;
+  transition: color 0.2s;
+}
+
+.control-group svg:hover {
+  color: white;
+}
+
+.colon {
+  font-size: 1.8rem;
+  margin-top: 15px;
+}
+
+.timer-btn {
+  width: 250px;
+  background: #FF6A6A;
+  color: white;
+  padding: 0.6rem;
+  border-radius: 25px;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.timer-btn:hover {
+  background: #ff5252;
+}
