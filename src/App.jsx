@@ -7,16 +7,26 @@ import Movies from './pages/Movies/Movies';
 import './App.css';
 
 function App() {
-  const isRegistered = localStorage.getItem('userData');
-  const hasCategories = localStorage.getItem('selectedCategories');
+  const [isRegistered, setIsRegistered] = React.useState(!!localStorage.getItem('userData'));
+  const [hasCategories, setHasCategories] = React.useState(!!localStorage.getItem('selectedCategories'));
+
+
+
+  const refreshAuth = () => {
+    setIsRegistered(!!localStorage.getItem('userData'));
+    setHasCategories(!!localStorage.getItem('selectedCategories'));
+  };
 
   return (
     <Router>
       <Routes>
-        <Route path="/" element={isRegistered ? <Navigate to="/categories" /> : <Registration />} />
-        <Route path="/categories" element={isRegistered ? <CategorySelection /> : <Navigate to="/" />} />
+        <Route path="/" element={isRegistered ? <Navigate to="/categories" /> : <Navigate to="/register" />} />
+        <Route path="/register" element={<Registration onRegister={refreshAuth} />} />
+        <Route path="/categories" element={isRegistered ? <CategorySelection onSelection={refreshAuth} /> : <Navigate to="/register" />} />
         <Route path="/dashboard" element={hasCategories ? <Dashboard /> : <Navigate to="/categories" />} />
         <Route path="/movies" element={hasCategories ? <Movies /> : <Navigate to="/dashboard" />} />
+        {/* Fallback to root */}
+        <Route path="*" element={<Navigate to="/" />} />
       </Routes>
     </Router>
   );

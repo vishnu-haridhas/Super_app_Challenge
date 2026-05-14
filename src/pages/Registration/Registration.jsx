@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import './Registration.css';
 import bgImage from '../../assets/registration_bg.png';
 
-const Registration = () => {
+const Registration = (props) => {
   const [formData, setFormData] = useState({
     name: '',
     username: '',
@@ -39,6 +39,7 @@ const Registration = () => {
     e.preventDefault();
     if (validate()) {
       localStorage.setItem('userData', JSON.stringify(formData));
+      if (props.onRegister) props.onRegister();
       navigate('/categories');
     }
   };
@@ -126,6 +127,9 @@ const Registration = () => {
           </p>
           <p className="footer-text">
             To learn more about how Superapp collects, uses, shares and protects your personal data please head Superapp <span>Privacy Policy</span>
+          </p>
+          <p className="signin-link">
+            Already have an account? <span onClick={() => alert('Sign in logic would go here. For now, please use the Sign Up form.')}>Sign In</span>
           </p>
         </div>
       </div>
